@@ -1,0 +1,91 @@
+{
+  "_about": "Saved role values at budget large, worked out by hand from t3.md. Keys are the role labels in setup-pstack step 5; a panel is a comma-separated list.",
+  "all": {
+    "budget": "large",
+    "roles": {
+      "feature, refactoring": "acpRegistry_github_copilot/gpt-6.10-sol reasoning_effort=xhigh",
+      "bug-fix": "acpRegistry_github_copilot/gpt-6.10-sol reasoning_effort=xhigh",
+      "perf-issue": "acpRegistry_github_copilot/gpt-6.10-sol reasoning_effort=xhigh",
+      "hillclimb": "acpRegistry_github_copilot/gpt-6.10-sol reasoning_effort=xhigh",
+      "judgment and prose": "acpRegistry_github_copilot/claude-opus-5.5 reasoning_effort=xhigh",
+      "hardest tasks": "acpRegistry_github_copilot/claude-opus-5.5 reasoning_effort=xhigh",
+      "how explorer": "acpRegistry_github_copilot/gpt-6.10-sol reasoning_effort=xhigh",
+      "how explainer": "acpRegistry_github_copilot/claude-opus-5.5 reasoning_effort=xhigh",
+      "why investigators": "acpRegistry_github_copilot/gpt-6.10-sol reasoning_effort=xhigh",
+      "why synthesizer": "acpRegistry_github_copilot/claude-opus-5.5 reasoning_effort=xhigh",
+      "reflect tooling": "acpRegistry_github_copilot/gpt-6.10-sol reasoning_effort=xhigh",
+      "reflect judgment, divergent, synthesizer": "acpRegistry_github_copilot/claude-opus-5.5 reasoning_effort=xhigh",
+      "arena runners": "acpRegistry_github_copilot/claude-opus-5.5 reasoning_effort=xhigh, acpRegistry_github_copilot/gpt-6.10-sol reasoning_effort=xhigh, acpRegistry_github_copilot/gemini-4-neon reasoning_effort=high",
+      "arena cross-judge pool": "acpRegistry_github_copilot/claude-opus-5.5 reasoning_effort=xhigh, acpRegistry_github_copilot/gpt-6.10-sol reasoning_effort=xhigh, acpRegistry_github_copilot/gemini-4-neon reasoning_effort=high",
+      "swarm workers": "acpRegistry_github_copilot/gpt-6.10-sol reasoning_effort=xhigh",
+      "architect runners": "acpRegistry_github_copilot/claude-opus-5.5 reasoning_effort=xhigh, acpRegistry_github_copilot/gpt-6.10-sol reasoning_effort=xhigh, acpRegistry_github_copilot/gemini-4-neon reasoning_effort=high",
+      "interrogate reviewers": "acpRegistry_github_copilot/claude-opus-5.5 reasoning_effort=xhigh, acpRegistry_github_copilot/gpt-6.10-sol reasoning_effort=xhigh, acpRegistry_github_copilot/gemini-4-neon reasoning_effort=high"
+    }
+  },
+  "no-claude": {
+    "budget": "large",
+    "roles": {
+      "feature, refactoring": "codex/gpt-6.10-sol reasoningEffort=xhigh",
+      "bug-fix": "codex/gpt-6.10-sol reasoningEffort=xhigh",
+      "perf-issue": "codex/gpt-6.10-sol reasoningEffort=xhigh",
+      "hillclimb": "codex/gpt-6.10-sol reasoningEffort=xhigh",
+      "judgment and prose": "codex/gpt-6.10-sol reasoningEffort=xhigh",
+      "hardest tasks": "codex/gpt-6.10-sol reasoningEffort=xhigh",
+      "how explorer": "codex/gpt-6.10-sol reasoningEffort=xhigh",
+      "how explainer": "codex/gpt-6.10-sol reasoningEffort=xhigh",
+      "why investigators": "codex/gpt-6.10-sol reasoningEffort=xhigh",
+      "why synthesizer": "codex/gpt-6.10-sol reasoningEffort=xhigh",
+      "reflect tooling": "codex/gpt-6.10-sol reasoningEffort=xhigh",
+      "reflect judgment, divergent, synthesizer": "codex/gpt-6.10-sol reasoningEffort=xhigh",
+      "arena runners": "codex/gpt-6.10-sol reasoningEffort=xhigh, acpRegistry_github_copilot/gemini-4-neon reasoning_effort=xhigh",
+      "arena cross-judge pool": "codex/gpt-6.10-sol reasoningEffort=xhigh, acpRegistry_github_copilot/gemini-4-neon reasoning_effort=xhigh",
+      "swarm workers": "codex/gpt-6.10-sol reasoningEffort=xhigh",
+      "architect runners": "codex/gpt-6.10-sol reasoningEffort=xhigh, acpRegistry_github_copilot/gemini-4-neon reasoning_effort=xhigh",
+      "interrogate reviewers": "codex/gpt-6.10-sol reasoningEffort=xhigh, acpRegistry_github_copilot/gemini-4-neon reasoning_effort=xhigh"
+    }
+  },
+  "one-vendor": {
+    "budget": "large",
+    "roles": {
+      "feature, refactoring": "acpRegistry_github_copilot/gpt-6.2-sol reasoning_effort=xhigh",
+      "bug-fix": "acpRegistry_github_copilot/gpt-6.2-sol reasoning_effort=xhigh",
+      "perf-issue": "acpRegistry_github_copilot/gpt-6.2-sol reasoning_effort=xhigh",
+      "hillclimb": "acpRegistry_github_copilot/gpt-6.2-sol reasoning_effort=xhigh",
+      "judgment and prose": "acpRegistry_github_copilot/gpt-6.2-sol reasoning_effort=xhigh",
+      "hardest tasks": "acpRegistry_github_copilot/gpt-6.2-sol reasoning_effort=xhigh",
+      "how explorer": "acpRegistry_github_copilot/gpt-6.2-sol reasoning_effort=xhigh",
+      "how explainer": "acpRegistry_github_copilot/gpt-6.2-sol reasoning_effort=xhigh",
+      "why investigators": "acpRegistry_github_copilot/gpt-6.2-sol reasoning_effort=xhigh",
+      "why synthesizer": "acpRegistry_github_copilot/gpt-6.2-sol reasoning_effort=xhigh",
+      "reflect tooling": "acpRegistry_github_copilot/gpt-6.2-sol reasoning_effort=xhigh",
+      "reflect judgment, divergent, synthesizer": "acpRegistry_github_copilot/gpt-6.2-sol reasoning_effort=xhigh",
+      "arena runners": "acpRegistry_github_copilot/gpt-6.2-sol reasoning_effort=xhigh",
+      "arena cross-judge pool": "acpRegistry_github_copilot/gpt-6.2-sol reasoning_effort=xhigh",
+      "swarm workers": "acpRegistry_github_copilot/gpt-6.2-sol reasoning_effort=xhigh",
+      "architect runners": "acpRegistry_github_copilot/gpt-6.2-sol reasoning_effort=xhigh",
+      "interrogate reviewers": "acpRegistry_github_copilot/gpt-6.2-sol reasoning_effort=xhigh"
+    }
+  },
+  "no-copilot": {
+    "budget": "large",
+    "roles": {
+      "feature, refactoring": "codex/gpt-6.10-sol reasoningEffort=xhigh",
+      "bug-fix": "codex/gpt-6.10-sol reasoningEffort=xhigh",
+      "perf-issue": "codex/gpt-6.10-sol reasoningEffort=xhigh",
+      "hillclimb": "codex/gpt-6.10-sol reasoningEffort=xhigh",
+      "judgment and prose": "claudeAgent/claude-opus-5-5 effort=xhigh",
+      "hardest tasks": "claudeAgent/claude-opus-5-5 effort=xhigh",
+      "how explorer": "codex/gpt-6.10-sol reasoningEffort=xhigh",
+      "how explainer": "claudeAgent/claude-opus-5-5 effort=xhigh",
+      "why investigators": "codex/gpt-6.10-sol reasoningEffort=xhigh",
+      "why synthesizer": "claudeAgent/claude-opus-5-5 effort=xhigh",
+      "reflect tooling": "codex/gpt-6.10-sol reasoningEffort=xhigh",
+      "reflect judgment, divergent, synthesizer": "claudeAgent/claude-opus-5-5 effort=xhigh",
+      "arena runners": "claudeAgent/claude-opus-5-5 effort=xhigh, codex/gpt-6.10-sol reasoningEffort=xhigh",
+      "arena cross-judge pool": "claudeAgent/claude-opus-5-5 effort=xhigh, codex/gpt-6.10-sol reasoningEffort=xhigh",
+      "swarm workers": "codex/gpt-6.10-sol reasoningEffort=xhigh",
+      "architect runners": "claudeAgent/claude-opus-5-5 effort=xhigh, codex/gpt-6.10-sol reasoningEffort=xhigh",
+      "interrogate reviewers": "claudeAgent/claude-opus-5-5 effort=xhigh, codex/gpt-6.10-sol reasoningEffort=xhigh"
+    }
+  }
+}

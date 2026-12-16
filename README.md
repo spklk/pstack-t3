@@ -27,7 +27,7 @@ Use a Unix-like environment with Node.js 22 or newer, Git 2.31 or newer, and a r
    node generate-pstack-t3-tree.mjs --doctor
    ```
 
-3. Start a new T3 thread and invoke `setup-pstack` to choose role models. The port links skills under `~/.agents/skills` and `~/.claude/skills`. The wrapper is `~/.local/bin/t3call`; add that directory to `PATH` if needed. The upstream checkout is never edited by the generator. Keep both checkouts available for diagnosis, updates and removal.
+3. Start a new T3 thread and invoke `setup-pstack` to choose role models. It picks from the models your own T3 session lists, since organizations enable different ones, and asks you to confirm. Rerun it when your access changes. The port links skills under `~/.agents/skills` and `~/.claude/skills`. The wrapper is `~/.local/bin/t3call`; add that directory to `PATH` if needed. The upstream checkout is never edited by the generator. Keep both checkouts available for diagnosis, updates and removal.
 
 To try the install without touching your existing skills, set `PSTACK_T3_HOME` to an empty temporary directory and `PSTACK_T3_BUILD` to a separate directory **before** step 2. Use the same values for removal. `--doctor` is offline and read-only; the installer stops if an existing file or link isn't its own.
 

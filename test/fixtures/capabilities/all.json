@@ -1,0 +1,413 @@
+{
+  "parentThreadId": "thread-0000",
+  "inheritedProviderInstanceId": "claudeAgent",
+  "inheritedModel": "claude-sonnet-5-5",
+  "inheritedOptions": [],
+  "runtimeMode": "full-access",
+  "interactionMode": "default",
+  "providers": [
+    {
+      "providerInstanceId": "acpRegistry_github_copilot",
+      "driverKind": "acpRegistry",
+      "displayName": "GitHub Copilot",
+      "models": [
+        {
+          "id": "auto",
+          "label": "Auto"
+        },
+        {
+          "id": "claude-opus-5.5",
+          "label": "Claude Opus 5.5",
+          "options": [
+            {
+              "id": "reasoning_effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ],
+              "default": "high"
+            }
+          ]
+        },
+        {
+          "id": "claude-opus-5.2",
+          "label": "Claude Opus 5.2",
+          "options": [
+            {
+              "id": "reasoning_effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ],
+              "default": "high"
+            }
+          ]
+        },
+        {
+          "id": "claude-sonnet-5.5",
+          "label": "Claude Sonnet 5.5",
+          "options": [
+            {
+              "id": "reasoning_effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh"
+              ],
+              "default": "high"
+            }
+          ]
+        },
+        {
+          "id": "claude-sonnet-5.1",
+          "label": "Claude Sonnet 5.1",
+          "options": [
+            {
+              "id": "reasoning_effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh"
+              ],
+              "default": "high"
+            }
+          ]
+        },
+        {
+          "id": "gpt-6.10-sol",
+          "label": "GPT-6.10 Sol",
+          "options": [
+            {
+              "id": "reasoning_effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh"
+              ],
+              "default": "high"
+            }
+          ]
+        },
+        {
+          "id": "gpt-6.2-sol",
+          "label": "GPT-6.2 Sol",
+          "options": [
+            {
+              "id": "reasoning_effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh"
+              ],
+              "default": "high"
+            }
+          ]
+        },
+        {
+          "id": "gpt-6.1-terra",
+          "label": "GPT-6.1 Terra",
+          "options": [
+            {
+              "id": "reasoning_effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh"
+              ],
+              "default": "high"
+            }
+          ]
+        },
+        {
+          "id": "gpt-6-astra",
+          "label": "GPT-6 Astra",
+          "options": [
+            {
+              "id": "reasoning_effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh"
+              ],
+              "default": "high"
+            }
+          ]
+        },
+        {
+          "id": "gemini-4-neon",
+          "label": "Gemini 4 Neon",
+          "options": [
+            {
+              "id": "reasoning_effort",
+              "values": [
+                "low",
+                "medium",
+                "high"
+              ],
+              "default": "medium"
+            }
+          ]
+        },
+        {
+          "id": "gemini-3-neon",
+          "label": "Gemini 3 Neon",
+          "options": [
+            {
+              "id": "reasoning_effort",
+              "values": [
+                "low",
+                "medium",
+                "high"
+              ],
+              "default": "medium"
+            }
+          ]
+        },
+        {
+          "id": "gemini-4-carbon",
+          "label": "Gemini 4 Carbon",
+          "options": [
+            {
+              "id": "reasoning_effort",
+              "values": [
+                "low",
+                "medium",
+                "high"
+              ],
+              "default": "medium"
+            }
+          ]
+        },
+        {
+          "id": "gemini-4-hydrogen",
+          "label": "Gemini 4 Hydrogen"
+        },
+        {
+          "id": "gemini-4-quartz",
+          "label": "Gemini 4 Quartz"
+        }
+      ],
+      "omittedModels": 0,
+      "canRunChildTask": true,
+      "canRunCrossProviderChildTask": true,
+      "constraints": []
+    },
+    {
+      "providerInstanceId": "acpRegistry_github_copilot_long",
+      "driverKind": "acpRegistry",
+      "displayName": "GitHub Copilot (long context)",
+      "models": [
+        {
+          "id": "claude-opus-5.5",
+          "label": "Claude Opus 5.5",
+          "options": [
+            {
+              "id": "reasoning_effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ],
+              "default": "high"
+            }
+          ]
+        },
+        {
+          "id": "gpt-6.10-sol",
+          "label": "GPT-6.10 Sol",
+          "options": [
+            {
+              "id": "reasoning_effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh"
+              ],
+              "default": "high"
+            }
+          ]
+        }
+      ],
+      "omittedModels": 0,
+      "canRunChildTask": true,
+      "canRunCrossProviderChildTask": true,
+      "constraints": []
+    },
+    {
+      "providerInstanceId": "claudeAgent",
+      "driverKind": "claudeAgent",
+      "displayName": "Claude",
+      "models": [
+        {
+          "id": "claude-opus-5-5",
+          "label": "Claude Opus 5.5",
+          "options": [
+            {
+              "id": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max",
+                "ultrathink"
+              ],
+              "default": "medium"
+            }
+          ]
+        },
+        {
+          "id": "claude-sonnet-5-5",
+          "label": "Claude Sonnet 5.5",
+          "options": [
+            {
+              "id": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max",
+                "ultrathink"
+              ],
+              "default": "medium"
+            }
+          ]
+        },
+        {
+          "id": "claude-fable-5-2",
+          "label": "Claude Fable 5.2",
+          "options": [
+            {
+              "id": "effort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max",
+                "ultrathink"
+              ],
+              "default": "medium"
+            }
+          ]
+        }
+      ],
+      "omittedModels": 0,
+      "canRunChildTask": true,
+      "canRunCrossProviderChildTask": true,
+      "constraints": []
+    },
+    {
+      "providerInstanceId": "codex",
+      "driverKind": "codex",
+      "displayName": "Codex",
+      "models": [
+        {
+          "id": "gpt-6.10-sol",
+          "label": "GPT-6.10 Sol",
+          "options": [
+            {
+              "id": "reasoningEffort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max",
+                "ultra"
+              ],
+              "default": "medium"
+            }
+          ]
+        },
+        {
+          "id": "gpt-6-astra",
+          "label": "GPT-6 Astra",
+          "options": [
+            {
+              "id": "reasoningEffort",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max",
+                "ultra"
+              ],
+              "default": "medium"
+            }
+          ]
+        }
+      ],
+      "omittedModels": 0,
+      "canRunChildTask": true,
+      "canRunCrossProviderChildTask": true,
+      "constraints": []
+    },
+    {
+      "providerInstanceId": "opencode",
+      "driverKind": "opencode",
+      "displayName": "OpenCode",
+      "models": [
+        {
+          "id": "opencode/gemini-4-neon",
+          "label": "Gemini 4 Neon",
+          "options": [
+            {
+              "id": "variant",
+              "values": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ],
+              "default": "medium"
+            }
+          ]
+        },
+        {
+          "id": "opencode/big-pickle",
+          "label": "Big Pickle"
+        }
+      ],
+      "omittedModels": 3,
+      "canRunChildTask": true,
+      "canRunCrossProviderChildTask": true,
+      "constraints": []
+    },
+    {
+      "providerInstanceId": "grok",
+      "driverKind": "grok",
+      "displayName": "Grok",
+      "models": [
+        {
+          "id": "grok-build",
+          "label": "Grok Build"
+        }
+      ],
+      "omittedModels": 0,
+      "canRunChildTask": false,
+      "canRunCrossProviderChildTask": false,
+      "constraints": [
+        "Provider instance is disabled."
+      ]
+    }
+  ]
+}
