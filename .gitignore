@@ -1,0 +1,5 @@
+build/
+.DS_Store
+/AGENTS.local.md
+/evidence/*
+!/evidence/pstack-commit.txt
